@@ -161,3 +161,4 @@ A aplicação sobe na porta `8080` e o Flyway aplica as migrations `V1` e `V2`.
 ## Licença
 
 MIT — veja o arquivo `LICENSE`.
+## Screenshots![Aplicação em execução](docs/screenshots/legacydesk-app.png)
